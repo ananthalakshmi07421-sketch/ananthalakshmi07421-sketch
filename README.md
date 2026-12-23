@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi there, I'm Ananthalakshmi! 👋
 
-<!--
-**ananthalakshmi07421-sketch/ananthalakshmi07421-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Computer Science Engineering Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a 3rd-year B.Tech Computer Science Engineering student passionate about programming, software development, and learning new technologies.
+
+### 🚀 About Me
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Interested in Software Development.
+- 🌱 Currently improving my programming and development skills.
+- 🔍 Exploring new technologies and building projects.
+- 🎯 Goal: Become a skilled Software Developer.
+
+### 🛠️ Technical Skills
+- **Programming:** Python
+- **Database:** SQL
+- **Web Technologies:** HTML, CSS, JavaScript
+- **Tools:** Git, GitHub, VS Code
+
+### 📂 My Projects
+
+- [Expense Tracker](https://github.com/ananthalakshmi07421-sketch/Decodelabs_expense-tracker)
+- [Tic Tac Toe Game](https://github.com/ananthalakshmi07421-sketch/Tictac.py)
+- [General Knowledge Quiz](https://github.com/ananthalakshmi07421-sketch/Decodelabs_general-quiz)
+- [Password Generator](https://github.com/ananthalakshmi07421-sketch/Decodelabs_passwordgenerator)
+- [To-Do List](https://github.com/ananthalakshmi07421-sketch/Decodelab_todolist)
+
+### 🌐 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/anantha-lakshmi-mekala/)
+- GitHub: [My GitHub Profile](https://github.com/ananthalakshmi07421-sketch)
+
+### 💫 My Motto
+"Keep Learning, Keep Building, Keep Growing!"
+
+---
+⭐ Thank you for visiting my profile!
